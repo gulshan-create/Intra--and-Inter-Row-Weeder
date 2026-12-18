@@ -1,5 +1,4 @@
-# Inter-and-Intra-Row-Weeder
-An intra- and inter-row weeder is a mechanical weeding machine used to remove weeds between and within crop rows. An IR sensor detects the crop position and helps control the weeding mechanism to avoid crop damage. It reduces manual labour, saves time, and improves weeding efficiency.
+
 # Inter- and Intra-Row Weeder
 
 Arduino/ESP8266 control program for an inter- and intra-row weeder. The program reads two limit switches and a serial distance sensor, then controls the motor through a relay according to the switch states and measured distance.
